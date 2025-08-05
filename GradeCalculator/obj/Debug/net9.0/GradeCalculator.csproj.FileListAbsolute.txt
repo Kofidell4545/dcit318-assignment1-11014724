@@ -1,0 +1,14 @@
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/bin/Debug/net9.0/GradeCalculator
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/bin/Debug/net9.0/GradeCalculator.deps.json
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/bin/Debug/net9.0/GradeCalculator.runtimeconfig.json
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/bin/Debug/net9.0/GradeCalculator.dll
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/bin/Debug/net9.0/GradeCalculator.pdb
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/obj/Debug/net9.0/GradeCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/obj/Debug/net9.0/GradeCalculator.AssemblyInfoInputs.cache
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/obj/Debug/net9.0/GradeCalculator.AssemblyInfo.cs
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/obj/Debug/net9.0/GradeCalculator.csproj.CoreCompileInputs.cache
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/obj/Debug/net9.0/GradeCalculator.dll
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/obj/Debug/net9.0/refint/GradeCalculator.dll
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/obj/Debug/net9.0/GradeCalculator.pdb
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/obj/Debug/net9.0/GradeCalculator.genruntimeconfig.cache
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/GradeCalculator/obj/Debug/net9.0/ref/GradeCalculator.dll

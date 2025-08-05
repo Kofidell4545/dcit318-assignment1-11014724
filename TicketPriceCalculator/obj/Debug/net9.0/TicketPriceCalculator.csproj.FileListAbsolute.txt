@@ -1,0 +1,14 @@
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.deps.json
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.runtimeconfig.json
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.dll
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.pdb
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.AssemblyInfoInputs.cache
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.AssemblyInfo.cs
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.csproj.CoreCompileInputs.cache
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.dll
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/obj/Debug/net9.0/refint/TicketPriceCalculator.dll
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.pdb
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.genruntimeconfig.cache
+/Users/nhyiraba_kofi/Desktop/dcit318-assignment1-11014724/TicketPriceCalculator/obj/Debug/net9.0/ref/TicketPriceCalculator.dll
